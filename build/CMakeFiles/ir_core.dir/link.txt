@@ -1,0 +1,2 @@
+/usr/bin/ar qc libir_core.a CMakeFiles/ir_core.dir/src/graph.cpp.o CMakeFiles/ir_core.dir/src/st_numbering.cpp.o CMakeFiles/ir_core.dir/src/eist.cpp.o
+/usr/bin/ranlib libir_core.a

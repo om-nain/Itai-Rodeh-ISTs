@@ -1,0 +1,56 @@
+[
+{
+  "directory": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/build",
+  "command": "/usr/bin/c++  -I/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/ir_core.dir/src/graph.cpp.o -c /Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/src/graph.cpp",
+  "file": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/src/graph.cpp",
+  "output": "CMakeFiles/ir_core.dir/src/graph.cpp.o"
+},
+{
+  "directory": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/build",
+  "command": "/usr/bin/c++  -I/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/ir_core.dir/src/st_numbering.cpp.o -c /Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/src/st_numbering.cpp",
+  "file": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/src/st_numbering.cpp",
+  "output": "CMakeFiles/ir_core.dir/src/st_numbering.cpp.o"
+},
+{
+  "directory": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/build",
+  "command": "/usr/bin/c++  -I/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/ir_core.dir/src/eist.cpp.o -c /Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/src/eist.cpp",
+  "file": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/src/eist.cpp",
+  "output": "CMakeFiles/ir_core.dir/src/eist.cpp.o"
+},
+{
+  "directory": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/build",
+  "command": "/usr/bin/c++  -I/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/ir_build.dir/app/ir_build.cpp.o -c /Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/app/ir_build.cpp",
+  "file": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/app/ir_build.cpp",
+  "output": "CMakeFiles/ir_build.dir/app/ir_build.cpp.o"
+},
+{
+  "directory": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/build",
+  "command": "/usr/bin/c++  -I/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/test_graph.dir/tests/test_graph.cpp.o -c /Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/tests/test_graph.cpp",
+  "file": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/tests/test_graph.cpp",
+  "output": "CMakeFiles/test_graph.dir/tests/test_graph.cpp.o"
+},
+{
+  "directory": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/build",
+  "command": "/usr/bin/c++  -I/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/test_st_numbering.dir/tests/test_st_numbering.cpp.o -c /Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/tests/test_st_numbering.cpp",
+  "file": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/tests/test_st_numbering.cpp",
+  "output": "CMakeFiles/test_st_numbering.dir/tests/test_st_numbering.cpp.o"
+},
+{
+  "directory": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/build",
+  "command": "/usr/bin/c++  -I/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/test_eist.dir/tests/test_eist.cpp.o -c /Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/tests/test_eist.cpp",
+  "file": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/tests/test_eist.cpp",
+  "output": "CMakeFiles/test_eist.dir/tests/test_eist.cpp.o"
+},
+{
+  "directory": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/build",
+  "command": "/usr/bin/c++  -I/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/test_eist_2ec.dir/tests/test_eist_2ec.cpp.o -c /Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/tests/test_eist_2ec.cpp",
+  "file": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/tests/test_eist_2ec.cpp",
+  "output": "CMakeFiles/test_eist_2ec.dir/tests/test_eist_2ec.cpp.o"
+},
+{
+  "directory": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/build",
+  "command": "/usr/bin/c++  -I/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/ir_verify.dir/app/ir_verify.cpp.o -c /Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/app/ir_verify.cpp",
+  "file": "/Users/om-nain/BTP/BTP/Baselines/Itai_Rodeh_IST/Itai_Rodeh_CPP/itai-rodeh/app/ir_verify.cpp",
+  "output": "CMakeFiles/ir_verify.dir/app/ir_verify.cpp.o"
+}
+]
